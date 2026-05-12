@@ -11,7 +11,7 @@ module github.com/roadrunner-server/roadrunner/{{.ModuleVersion}}
 go 1.26
 
 require (
-	github.com/olekukonko/tablewriter v1.1.3
+	github.com/olekukonko/tablewriter v1.1.4
 	github.com/buger/goterm v1.0.4
 	github.com/dustin/go-humanize v1.0.1
 	github.com/fatih/color v1.18.0
